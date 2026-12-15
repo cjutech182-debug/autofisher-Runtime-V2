@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "autofisher",
+	"version": "${version}",
+	"name": "AutoFisher",
+	"description": "Client-side auto fishing: reels in the moment a fish bites and recasts.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.autofisher.client.AutoFisherClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "autofisher.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
