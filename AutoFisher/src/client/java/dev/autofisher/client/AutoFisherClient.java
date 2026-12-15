@@ -56,7 +56,6 @@ public final class AutoFisherClient implements ClientModInitializer {
 			enabled = !enabled;
 			reset();
 			if (mc.player != null) {
-				mc.gui.setOverlayMessage(Component.translatable(enabled ? "autofisher.on" : "autofisher.off"), false);
 			}
 		}
 
